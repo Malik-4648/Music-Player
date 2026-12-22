@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopify</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <div class="allparent">
+    <div class="topnav">
+      <!-- logo -->
+      <div class="logo">
+        <img src="svgs/logo/logo.svg" alt="logo" />
+      </div>
+      <!-- searchbox -->
+      <div class="search">
+        <input
+          class="searchbar"
+          id="text"
+          type="text"
+          placeholder="Search Your Favourite song..."
+        />
+        <span class="searchlogo">🔍</span>
+      </div>
+    </div>
+    <div class="parent">
+      <div class="left">
+        <!-- Homebox -->
+        <div class="homebox">
+          <!-- homeimg -->
+          <div class="homeimg">
+            <img src="svgs/new/home.svg" alt="Home" />
+            <p>HOME</p>
+          </div>
+          <!-- searchimg -->
+          <div class="searchimg">
+            <img src="svgs/new/search.svg" alt="Search" />
+            <p>SEARCH</p>
+          </div>
+        </div>
+        <!-- librarybox -->
+        <div class="librarybox">
+          <div class="libimg">
+            <div class="lib">
+              <img src="svgs/new/library.svg" alt="library" />
+              <p>Library</p>
+            </div>
+            <div class="plus">
+              <p>+</p>
+            </div>
+          </div>
+          <!-- Favourite list -->
+          <div class="listbox">
+            <ul class="list allcardlist">
+              <!-- list js as add ho gi -->
+              <p class="nosave">Saved Song</p>
+            </ul>
+          </div>
+          <!-- footer link add -->
+          <footer>
+            <img class="profile" src="img/profile.jpg" alt="logo" />
+            <img class="setting" src="svgs/new/about.svg" alt="" />
+            <div class="footer">
+              <div>
+                <a href="https://www.spotify.com/jp/legal/"
+                  ><span>legal</span></a
+                >
+              </div>
+              <div>
+                <a href="https://www.spotify.com/jp/privacy/"
+                  ><span>Privacy Center</span></a
+                >
+              </div>
+              <div>
+                <a href="https://www.spotify.com/jp/legal/privacy.policy/"
+                  ><span>Privacy Policy</span></a
+                >
+              </div>
+              <div>
+                <a href="https://www.spotify.com/jp/legal/cookies.policy"
+                  ><span>Cookies</span></a
+                >
+              </div>
+              <div>
+                <a href="https://www.spotify.com/jp/legal/privacy.policy/#s3"
+                  ><span>About Ads</span></a
+                >
+              </div>
+              <div>
+                <a href="https://www.spotify.com/jp/Accessibility/"
+                  ><span>accessibility</span></a
+                >
+              </div>
+            </div>
+          </footer>
+        </div>
+      </div>
+      <div class="right">
+        <!-- mainbox -->
+        <div class="main">
+          <!-- music playbox -->
+          <div class="playbox paused">              
+            <!-- song name and time -->
+            <div class="songtime">
+              <h2 class="Dname">
+                <span class="sname">PalPal</span
+                ><span class="wname">writter</span>
+              </h2>
+              <p>
+                <span class="ctime">0:00</span>
+                <span>/</span>
+                <span class="ttime">0:00</span>
+              </p>
+            </div>
+            <!-- svgs -->
+            <div class="icon">
+              <img class="previous" src="svgs/Other/previous.svg" alt="" />
+              <img id="playsong" src="svgs/Other/play.svg" alt="play" />
+              <img class="next" src="svgs/Other/next.svg" alt="next" />
+            </div>
+            <!-- playbar -->
+            <div class="playbar">
+              <span class="dot"></span>
+            </div>
+            <div class="wave"></div>
+            <div class="wave wave2"></div>
+            <div class="shine"></div>
+          </div>
+          <!-- all song detail and cards -->
+          <div class="allcontent">
+            <!-- song card -->
+            <h2 class="headtext">Trending</h2>
+            <div class="cardlist allcardlist">
+              <!-- js sa card add ho ga -->
+            </div>
+            <!-- All song list -->
+            <h2 class="allsongtext">All Song</h2>
+            <div class="allsong allcardlist">
+              <!-- js sa card add ho ga -->
+            </div>
+          </div>
+          <div class="searchview">
+            <div class="searchtext">
+              <h2 class="resulttext"></h2>
+            </div>
+              <div class="searchcard , allcardlist">
+                <!-- js sa card add ho ga -->
+              </div>
+          </div>
+          <!-- /=/=/=/= -->
+        </div>
+      </div>
+    </div>
+      </div>
+    <script src="Script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,819 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: black;
+  position: relative;
+}
+.parent {
+  display: flex;
+}
+.left {
+  background-color: hwb(0 6% 94%);
+  margin: 5px;
+  width: 60px;
+  height: 91vh;
+  border-radius: 10px;
+  position: fixed;
+  left: 0;
+  top: 51px;
+  transition: all 0.1s;
+  z-index: 10;
+}
+.topnav {
+  background-color: hwb(0 12% 88%);
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+}
+.logo img {
+  width: 120px;
+  margin: 10px;
+}
+.search {
+  margin: 20px;
+  position: relative;
+}
+#text {
+  width: 200px;
+  color: white;
+  padding: 8px;
+  background-color: hwb(0 20% 80%);
+  border: none;
+  border-radius: 15px;
+  outline: none;
+}
+.searchlogo {
+  position: absolute;
+  right: 5px;
+  bottom: 7px;
+  cursor: pointer;
+}
+.homebox {
+  background-color: hwb(0 10% 90%);
+  border-radius: 10px;
+  height: 20vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+.homeimg {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+.homeimg:hover {
+  background-color: grey;
+  width: 180px;
+  height: 30px;
+  border-radius: 15px;
+}
+.homeimg img {
+  width: 24px;
+  height: 24px;
+  filter: invert();
+}
+.homeimg p {
+  color: white;
+  display: none;
+}
+.searchimg {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  align-items: center;
+}
+.searchimg:hover {
+  background-color: grey;
+  width: 180px;
+  height: 30px;
+  border-radius: 15px;
+}
+.searchimg img {
+  width: 24px;
+  height: 24px;
+  filter: invert();
+}
+.searchimg p {
+  color: white;
+  display: none;
+}
+.librarybox {
+  background-color: hwb(0 10% 90%);
+  border-radius: 10px;
+  margin-top: 2px;
+  height: 71vh;
+  position: relative;
+}
+.libimg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 5px 0;
+  height: 50px;
+}
+.lib {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.libimg img {
+  filter: invert();
+  width: 30px;
+  height: 30px;
+  margin-top: 5px;
+}
+.libimg p {
+  color: white;
+  display: none;
+}
+.plus {
+  color: white;
+  font-size: 25px;
+  font-weight: 300;
+  display: none;
+}
+.left:hover {
+  width: 200px;
+}
+.left:hover .homeimg p {
+  display: block;
+}
+.left:hover .searchimg p {
+  display: block;
+}
+.left:hover .libimg p {
+  display: block;
+}
+.left:hover .plus {
+  display: block;
+}
+.profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 60px;
+  left: 10px;
+  cursor: pointer;
+}
+.footer {
+  display: flex;
+  flex-direction: row;
+  gap: 0 10px;
+  flex-wrap: wrap;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 50px;
+  overflow: hidden;
+}
+.footer div a {
+  color: grey;
+  text-decoration: none;
+  font-size: 10px;
+  margin: 5px;
+  display: none;
+}
+.left:hover .footer div a {
+  display: block;
+}
+.setting {
+  filter: invert();
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+}
+.left:hover .setting {
+  display: none;
+}
+.listbox {
+  background-color: lab(18% 0 0);
+  margin: 10px;
+  height: 47vh;
+  width: 180px;
+  border-radius: 15px;
+  display: none;
+  overflow: scroll;
+}
+.listbox .list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.list li {
+  background-color: hwb(0 7% 93%);
+  height: 40px;
+  width: 170px;
+  margin: 1px;
+  border-radius: 10px;
+  position: relative;
+}
+.delet {
+  position: absolute;
+  top: -5px;
+  right: 5px;
+  height: 10px;
+  width: 10px;
+}
+.list li .box {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 5px;
+  filter: invert();
+}
+.boximg {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.boximg img {
+  width: 20px;
+  height: 20px;
+}
+.boximg h2 {
+  font-size: 13px;
+}
+.boximg p {
+  font-size: 10px;
+  color: grey;
+}
+.left:hover .listbox {
+  display: block;
+}
+.list li.liplaying .boximg img {
+  animation: iconspin 2s linear infinite;
+  background: #e1289f;
+  border-radius: 50%;
+  padding: 3px;
+}
+@keyframes iconspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+body.songpaused .list li.liplaying .boximg img {
+  animation-play-state: paused;
+}
+.right {
+  background-color: hwb(0 20% 80%);
+  height: 100vh;
+  width: 100vw;
+}
+.main {
+  height: 80vh;
+  width: 81vw;
+  padding-bottom: 5px;
+  margin: 55px 0 0 70px;
+  border-radius: 15px;
+  position: relative;
+  overflow: scroll;
+}
+.playbox {
+  background-color: hwb(0 10% 90%);
+  height: 85px;
+  width: 80vw;
+  position: fixed;
+  bottom: 10px;
+  z-index: 1;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+
+  overflow: hidden;
+  background: linear-gradient(90deg, #0f0f0f, #1a2e1a, #0f0f0f);
+  background-size: 200% 100%;
+  animation:
+    bgMove 4s linear infinite,
+    glowPulse 1.8s ease-in-out infinite;
+  box-shadow: 0 0 25px rgba(30, 215, 96, 0.35);
+}
+
+@keyframes bgMove {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 200% 0%;
+  }
+}
+
+@keyframes glowPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 12px rgba(30, 215, 96, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(30, 215, 96, 0.6);
+  }
+}
+
+.wave {
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 200%;
+  height: 48px;
+  opacity: 0.6;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'><path d='M0,60 C200,110 400,10 600,60 C800,110 1000,10 1200,60 L1200,120 L0,120 Z' fill='%231ed760' fill-opacity='0.35'/></svg>");
+  background-size: 50% 100%;
+  background-repeat: repeat-x;
+  animation: waveMove 3s linear infinite;
+}
+.wave2 {
+  opacity: 0.35;
+  height: 30px;
+  animation-duration: 2s;
+  animation-direction: reverse;
+}
+@keyframes waveMove {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.shine {
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transform: skewX(-20deg);
+  animation: shineMove 2.8s ease-in-out infinite;
+}
+@keyframes shineMove {
+  0% {
+    left: -50%;
+  }
+  60%,
+  100% {
+    left: 130%;
+  }
+}
+.wave,
+.wave2,
+.shine {
+  pointer-events: none;
+}
+.playbox.paused {
+  animation-play-state: paused;
+  box-shadow: 0 0 5px rgba(30, 215, 96, 0.1);
+}
+.playbox.paused .wave,
+.playbox.paused .wave2,
+.playbox.paused .shine {
+  animation-play-state: paused;
+}
+.playbox .icon {
+  filter: invert();
+  height: 30px;
+  width: 80vw;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  margin-bottom: 5px;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.songtime {
+  color: white;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+
+.songtime .Dname {
+  position: absolute;
+  left: 10px;
+  top: 7px;
+}
+.songtime h2 .sname {
+  font-size: 16px;
+}
+.songtime h2 .wname {
+  font-size: 11px;
+  margin-left: 3px;
+  color: grey;
+}
+.songtime p {
+  font-size: 14px;
+  position: absolute;
+  right: 10px;
+  top: 15px;
+}
+.icon img {
+  width: 30px;
+  height: 30px;
+}
+.playbar {
+  border: 2px solid grey;
+  width: 75vw;
+  height: 0;
+  margin-top: 40px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  box-sizing: border-box;
+}
+.playbar span {
+  background-color: hwb(0 100% 0%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  transform: translateX(-50%);
+  transition: left 0.25s linear;
+}
+.headtext {
+  color: white;
+  margin: 15px;
+}
+.cardlist {
+  margin: 7px;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  overflow: auto;
+  flex-shrink: 0;
+}
+.card {
+  background-color: hwb(0 10% 90%);
+  height: 170px;
+  width: 120px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.card .songimg {
+  width: 115px;
+  height: 115px;
+  border-radius: 10px;
+  margin: 2px;
+}
+.cardtext {
+  margin-left: 6px;
+}
+.cardtext h2 {
+  font-size: 15px;
+  color: white;
+}
+.cardtext p {
+  font-size: 10px;
+  margin-top: 3px;
+  color: grey;
+}
+.playbtn {
+  width: 35px;
+  height: 35px;
+  position: absolute;
+  right: 5px;
+  bottom: 50px;
+  opacity: 0;
+  transition: all 0.3s;
+}
+.card:hover .playbtn {
+  opacity: 1;
+  bottom: 60px;
+}
+.allsongtext {
+  color: white;
+  margin: 15px;
+}
+.allsong {
+  margin-left: 10px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.allcard {
+  background-color: hwb(0 10% 90%);
+  height: 130px;
+  width: 91px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.allcard .allsongimg {
+  width: 85px;
+  height: 85px;
+  border-radius: 10px;
+  margin: 3px;
+}
+.savecard {
+  position: absolute;
+  bottom: 7px;
+  right: 7px;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+.savecard.pop {
+  animation: popSave 0.45s ease;
+}
+@keyframes popSave {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.3) translateY(-5px);
+  }
+  60% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.allcardtext {
+  margin-left: 4px;
+}
+.allcardtext h2 {
+  font-size: 13px;
+  color: white;
+}
+.allcardtext p {
+  font-size: 8px;
+  margin-top: 2px;
+  color: grey;
+}
+.searchtext {
+  width: 81vw;
+  color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.searchcard {
+  margin-left: 10px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.music-dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 22px;
+  height: 22px;
+  background: #1ed760;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  box-shadow: 0 0 10px rgba(30, 215, 96, 0.7);
+  z-index: 5;
+}
+
+.music-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid #1ed760;
+  animation: dotPulse 1.2s ease-out infinite;
+}
+
+@keyframes dotPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+body.songpaused .music-dot {
+  background: #777;
+  box-shadow: none;
+}
+body.songpaused .music-dot::after {
+  animation-play-state: paused;
+  opacity: 0;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.allcontent,
+.searchview {
+  animation: fadeIn 0.4s ease;
+}
+.searchcard .allcard {
+  animation: none;
+}
+.card,
+.allcard {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+.card:hover,
+.allcard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(30, 215, 96, 0.25);
+}
+.cardlist {
+  padding-top: 6px;
+}
+.card,
+.allcard {
+  animation: fadeIn 0.5s ease backwards;
+}
+.cardlist .card:nth-child(2),
+.allsong .allcard:nth-child(2) {
+  animation-delay: 0.05s;
+}
+.cardlist .card:nth-child(3),
+.allsong .allcard:nth-child(3) {
+  animation-delay: 0.1s;
+}
+.cardlist .card:nth-child(4),
+.allsong .allcard:nth-child(4) {
+  animation-delay: 0.15s;
+}
+.cardlist .card:nth-child(5),
+.allsong .allcard:nth-child(5) {
+  animation-delay: 0.2s;
+}
+.allsong .allcard:nth-child(n + 6) {
+  animation-delay: 0.25s;
+}
+.searchcard .allcard {
+  animation: none;
+}
+.icon img {
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.icon img:hover {
+  transform: scale(1.15);
+}
+.icon img:active {
+  transform: scale(0.85);
+}
+.savecard {
+  transition: transform 0.2s ease;
+}
+.savecard:hover {
+  transform: scale(1.25);
+}
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.list li {
+  animation: slideIn 0.3s ease;
+}
+#text {
+  transition: box-shadow 0.3s ease;
+}
+#text:focus {
+  box-shadow: 0 0 0 2px #1ed760;
+}
+.playbar span {
+  transition:
+    left 0.25s linear,
+    width 0.2s,
+    height 0.2s;
+}
+.playbar:hover span {
+  width: 14px;
+  height: 14px;
+}
+@media (min-width: 518px) {
+  .topnav {
+    left: 0;
+    width: 100%;
+  }
+  #text {
+    width: 300px;
+  }
+  .main {
+    width: calc(100vw - 80px);
+    height: calc(100vh - 160px);
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+  .playbox {
+    left: 70px;
+    width: calc(100vw - 80px);
+  }
+  .playbox .icon {
+    width: 100%;
+  }
+  .playbar {
+    width: 90%;
+  }
+  .songtime h2 .sname {
+    font-size: 20px;
+  }
+  .songtime h2 .wname {
+    font-size: 13px;
+  }
+  .songtime p {
+    font-size: 16px;
+  }
+  .icon img {
+    width: 34px;
+    height: 34px;
+  }
+  .searchtext {
+    width: 100%;
+  }
+  .headtext,
+  .allsongtext {
+    font-size: 28px;
+    margin: 20px 15px;
+  }
+  .card {
+    width: 168px;
+    height: 238px;
+  }
+  .card .songimg {
+    width: 162px;
+    height: 162px;
+  }
+  .cardtext h2 {
+    font-size: 18px;
+  }
+  .cardtext p {
+    font-size: 13px;
+  }
+  .playbtn {
+    width: 45px;
+    height: 45px;
+    bottom: 70px;
+  }
+  .card:hover .playbtn {
+    bottom: 85px;
+  }
+  .cardlist {
+    gap: 12px;
+  }
+  .allcard {
+    width: 130px;
+    height: 185px;
+  }
+  .allcard .allsongimg {
+    width: 124px;
+    height: 124px;
+  }
+  .allcardtext h2 {
+    font-size: 16px;
+  }
+  .allcardtext p {
+    font-size: 11px;
+  }
+  .savecard {
+    width: 20px;
+    height: 20px;
+  }
+  .allsong,
+  .searchcard {
+    gap: 14px;
+  }
+}

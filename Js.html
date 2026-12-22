@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body{ background: black; color: white; font-family: sans-serif; display: flex; gap: 20px; padding: 20px; }
+  .box{ background: #1a1a1a; width: 250px; padding: 15px; border-radius: 10px; }
+  .item{
+    background: #2a2a2a;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+  }
+  .item:hover{ background: #3a3a3a; }
+  h3{ margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h3>All Items</h3>
+  <div id="allList"></div>
+</div>
+
+<div class="box">
+  <h3>🔥 Trending Now</h3>
+  <div id="trendingList"></div>
+</div>
+
+<script>
+  let allItems = ["Burger", "Pizza", "Shawarma", "Biryani", "Zinger", "Fries"];
+  let trending = [];
+
+  function showLists(){
+    // All Items dikhao
+    let allDiv = document.getElementById("allList");
+    allDiv.innerHTML = "";
+    allItems.forEach(function(item){
+      allDiv.innerHTML += `<div class="item" onclick="addToTrending('${item}')">${item} <span>+</span></div>`;
+    });
+
+    // Trending dikhao
+    let trendDiv = document.getElementById("trendingList");
+    trendDiv.innerHTML = "";
+    if(trending.length === 0){
+      trendDiv.innerHTML = "<p style='color:grey'>Abhi kuch trending nahi hai</p>";
+    }
+    trending.forEach(function(item){
+      trendDiv.innerHTML += `<div class="item" onclick="removeFromTrending('${item}')">${item} <span>❌</span></div>`;
+    });
+  }
+
+  // Trending me daalo
+  function addToTrending(item){
+    trending.push(item);
+    // All list se hata do taake dobara na aaye
+    allItems = allItems.filter(function(i){ return i !== item; });
+    showLists();
+  }
+
+  // Trending se hatao
+  function removeFromTrending(item){
+    allItems.push(item);
+    trending = trending.filter(function(i){ return i !== item; });
+    showLists();
+  }
+
+  showLists();
+</script>
+</body>
+</html>
