@@ -5,6 +5,11 @@
 body {
   background-color: black;
   position: relative;
+  overflow: hidden;
+}
+.main,
+.listbox {
+  overscroll-behavior: contain;
 }
 .parent {
   display: flex;
@@ -13,7 +18,7 @@ body {
   background-color: hwb(0 6% 94%);
   margin: 5px;
   width: 60px;
-  height: 91vh;
+  height: 91dvh;
   border-radius: 10px;
   position: fixed;
   left: 0;
@@ -57,7 +62,7 @@ body {
 .homebox {
   background-color: hwb(0 10% 90%);
   border-radius: 10px;
-  height: 20vh;
+  height: 20dvh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -109,7 +114,7 @@ body {
   background-color: hwb(0 10% 90%);
   border-radius: 10px;
   margin-top: 2px;
-  height: 71vh;
+  height: 71dvh;
   position: relative;
 }
 .libimg {
@@ -200,7 +205,7 @@ body {
 .listbox {
   background-color: lab(18% 0 0);
   margin: 10px;
-  height: 47vh;
+  height: 47dvh;
   width: 180px;
   border-radius: 15px;
   display: none;
@@ -270,11 +275,11 @@ body.songpaused .list li.liplaying .boximg img {
 }
 .right {
   background-color: hwb(0 20% 80%);
-  height: 100vh;
+  height: 100dvh;
   width: 100vw;
 }
 .main {
-  height: 80vh;
+  height: 80dvh;
   width: 81vw;
   padding-bottom: 5px;
   margin: 55px 0 0 70px;
